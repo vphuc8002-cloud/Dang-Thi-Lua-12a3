@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Mini - Đặng Thị Lụa</title>
+    <!-- Tải Tailwind CSS cho giao diện hiện đại và responsive -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Cấu hình Tailwind cho màu sắc chủ đạo xanh dương -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#007bff', // Xanh dương đậm chủ đạo
+                        'secondary-blue': '#a8dadc', // Xanh dương nhạt làm nền/điểm nhấn
+                        'dark-blue': '#1d3557', // Màu chữ/nền tối
+                        'light-bg': '#f8f9fa', // Màu nền sáng
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Font Inter từ Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* CSS tuỳ chỉnh cho các yếu tố đặc biệt */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+            scroll-behavior: smooth;
+        }
+        /* Style cho Avatar và các ảnh khác */
+        .avatar {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 5px solid white; /* Viền trắng nổi bật */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Đổ bóng nhẹ */
+        }
+        /* Hiệu ứng di chuột cho các liên kết và nút */
+        a, .project-item {
+            transition: all 0.3s ease-in-out;
+        }
+        .project-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 123, 255, 0.2);
+        }
+        .section-title {
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background-color: #007bff; /* Gạch chân màu xanh dương */
+            border-radius: 9999px;
+        }
+        /* Đã xóa các style liên quan đến .no-image-placeholder và .project-item.no-image */
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- ==== HEADER / TRANG CHỦ ==== -->
+    <header id="home" class="bg-primary-blue text-white py-16 md:py-24 shadow-lg">
+        <div class="container mx-auto px-4 max-w-4xl text-center">
+            <div class="hero flex flex-col items-center">
+                <img src="lua.jpg" alt="Ảnh đại diện" class="avatar rounded-full mb-6">
+                <h1 class="text-3xl md:text-5xl font-extrabold mb-2">
+                    Xin chào, mình là 
+                    <span class="highlight text-secondary-blue">Đặng Thị Lụa</span>
+                </h1>
+                <p class="tagline text-xl md:text-2xl font-light opacity-90 border-t border-secondary-blue mt-4 pt-4">
+                    Học sinh – Sáng tạo – Ham học hỏi
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==== GIỚI THIỆU BẢN THÂN ==== -->
+    <section id="about" class="py-16 md:py-20 bg-white">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl font-bold section-title text-dark-blue mb-8">Giới thiệu bản thân</h2>
+            <div class="md:flex md:space-x-8 items-center">
+                <div class="md:w-full"> <!-- Đã đổi thành w-full vì không còn ảnh minh họa nữa -->
+                    <p class="text-lg leading-relaxed mb-4">
+                        Chào các cậu, mình là Đặng Lụa đâyy. Mình là học sinh lớp 12a3 Trường THCS-THPT Minh Hòa.
+                    </p>
+                    <p class="text-lg leading-relaxed mb-4 font-semibold text-primary-blue">
+                        Sở thích cá nhân: đan len, làm bánh, vẽ tranh.
+                    </p>
+                </div>
+                <!-- Đã xóa: <div class="md:w-1/3 mt-8 md:mt-0 flex justify-center">
+                    <img src="hobby.jpg" class="illustration w-full max-w-xs rounded-lg shadow-xl" alt="Ảnh minh họa sở thích">
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==== HOẠT ĐỘNG / SẢN PHẨM ==== -->
+    <section id="projects" class="py-16 md:py-20 bg-light-bg border-t border-gray-200">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <h2 class="text-3xl font-bold section-title text-dark-blue mb-10">Sản phẩm & Hoạt động</h2>
+            <div class="project-list grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Dự án 1 -->
+                <div class="project-item bg-white p-6 rounded-xl shadow-lg border-t-4 border-primary-blue">
+                    <img src="vetranh.jpg" class="project-img w-full h-40 object-cover mb-4 rounded-md bg-gray-200" alt="Hoạt động 1">
+                    <h3 class="text-xl font-bold text-dark-blue mb-2">1. Vẽ tranh</h3>
+                </div>
+                
+                <!-- Dự án 2 -->
+                <div class="project-item bg-white p-6 rounded-xl shadow-lg border-t-4 border-primary-blue">
+                    <img src="hocnhom.jpg" class="project-img w-full h-40 object-cover mb-4 rounded-md bg-gray-200" alt="Hoạt động 2">
+                    <h3 class="text-xl font-bold text-dark-blue mb-2">2. Học nhóm</h3>
+                </div>
+                
+                <!-- Dự án 3 - Đã thêm lại ảnh -->
+                <div class="project-item bg-white p-6 rounded-xl shadow-lg border-t-4 border-primary-blue">
+                    <img src="onthi.jpg" class="project-img w-full h-40 object-cover mb-4 rounded-md bg-gray-200" alt="Hoạt động 3">
+                    <h3 class="text-xl font-bold text-dark-blue mb-2">3. Ôn thi</h3>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ==== FOOTER ==== -->
+    <footer class="bg-dark-blue text-white py-10">
+        <div class="container mx-auto px-4 max-w-4xl text-center">
+            <h3 class="text-2xl font-semibold mb-4 border-b border-secondary-blue inline-block pb-2">Liên hệ</h3>
+            <div class="space-y-2 mb-6">
+                <p>Email: 
+                    <a href="mailto:luathidang0203@gmail.com" class="text-secondary-blue hover:text-white underline">
+                        luathidang0203@gmail.com
+                    </a>
+                </p>
+                <p>Điện thoại: 
+                    <a href="tel:0353951410" class="text-secondary-blue hover:text-white underline">
+                        0353 951 410
+                    </a>
+                </p>
+            </div>
+            
+            <div class="social-links mb-6">
+                 <a href="https://www.facebook.com/anglua.684251" target="_blank" rel="noopener noreferrer" class="text-secondary-blue hover:text-white mx-3 font-medium underline">
+                    Facebook Cá nhân
+                 </a>
+            </div>
+            
+            <p class="text-sm pt-4 border-t border-gray-600">
+                &copy; 2025 Portfolio Mini. Được thiết kế bởi Đặng Thị Lụa.
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
